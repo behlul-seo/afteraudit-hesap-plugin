@@ -1,0 +1,78 @@
+# Claude Code için AfterAudit (hesaplı)
+
+[English](README.md)
+
+AfterAudit projeleriniz Claude Code'un içinde: bir görevi ve kanıtını okuyun, düzeltmeyi onayınızla kendi deponuzda uygulayın, sonucu
+bir sonraki tarama ölçsün. Hesap istemeyen ücretsiz kontrol ayrı bir eklentide:
+[behlul-seo/afteraudit-plugin](https://github.com/behlul-seo/afteraudit-plugin).
+
+## Gerekenler
+
+Ücretli planda ([Radar ya da Pro](https://afteraudit.com/tr/fiyatlar)) bir AfterAudit hesabı, en az bir proje ve Claude Code.
+
+## Kurulum
+
+```bash
+claude plugin install afteraudit-hesap --marketplace behlul-seo/afteraudit-hesap-plugin
+```
+
+`--marketplace` için Claude Code 2.1.292 ya da daha yenisi gerekir. Claude Code içinden kurmak isterseniz önce
+`/plugin marketplace add behlul-seo/afteraudit-hesap-plugin`, sonra `/plugin install afteraudit-hesap@afteraudit-hesap` yazın.
+
+Ardından hesabınıza bağlayın:
+
+1. Claude Code'da `/mcp` yazın, `afteraudit-hesap` satırını seçip giriş yapın
+2. Açılan AfterAudit sayfasında projeleri ve izinleri seçip izin verin
+
+Yalnız bağlantıyı isterseniz: `claude mcp add --transport http afteraudit-hesap https://mcp.afteraudit.com/hesap`
+
+AfterAudit, Claude hesabınızı istemez ve görmez. Bağlantıyı https://app.afteraudit.com/projects/connections sayfasından istediğiniz an
+kesebilirsiniz.
+
+## Beceriler
+
+| Beceri                                            | Ne yapar                                                     |
+| ------------------------------------------------- | ------------------------------------------------------------ |
+| `/afteraudit-hesap:gunaydin`                      | Günün özeti: en çok üç düzeltme ve eski düzeltmelerin durumu |
+| `/afteraudit-hesap:gorev-uygula <görev anahtarı>` | Tek görev: kanıt, plan, onayınız, düzenleme, kontrol         |
+| `/afteraudit-hesap:dogrula <görev anahtarı>`      | Yayına aldığınız düzeltme son taramada tutmuş mu             |
+| `/afteraudit-hesap:yonetici-ozeti`                | Yöneticiniz için kısa durum özeti                            |
+
+## Araçlar
+
+| Araç                   | İzin           |                                                                |
+| ---------------------- | -------------- | -------------------------------------------------------------- |
+| `projeler`             | `proje:oku`    | bağlantının projeleri                                          |
+| `gunluk_ozet`          | `gorev:oku`    | günün özeti                                                    |
+| `islerim`              | `gorev:oku`    | düzeltme görevleri ve durumları                                |
+| `gorev`                | `gorev:oku`    | bir görevin kanıt dosyası                                      |
+| `url_kaniti`           | `kanit:oku`    | taramanın bir adres için sakladıkları                          |
+| `sinyaller`            | `kanit:oku`    | fırsat sinyalleri                                              |
+| `kanit_ara`            | `kanit:oku`    | taramadaki adreslerde ve bulgularda arama                      |
+| `arama_verisi`         | `gsc:oku`      | görev başına Search Console kanıtımız ve ona dayanan sinyaller |
+| `baglanti_plani`       | `gsc:oku`      | eklenmeye hazır iç bağlantılar ve onayladığınız listeler       |
+| `beyan_et`             | `gorev:beyan`  | bir görevi düzeltildi diye işaretlemek (yalnız proje sahibi)   |
+| `yeniden_kontrol_iste` | `kontrol:iste` | düzeltmeyi son taramayla karşılaştırmak (yalnız proje sahibi)  |
+
+`null` bilinmiyor demektir, sıfır demek değildir.
+
+## Veriniz
+
+Seçtiğiniz projelerin görev ve tarama verisi, bağladığınız uygulamaya ve onu sunan şirkete gider (Claude Code için Anthropic). O şirket
+veriyi kendi koşullarına göre işler.
+
+Search Console verisi AfterAudit'ten yalnız `gsc:oku` izinli araçlarla çıkar. Bu araçlar henüz açılmamış olabilir. Açıldığında
+izinleri işaretsiz gelir ve yalnız sahibi olduğunuz, Google hesabını da kendiniz bağladığınız projede cevap verirler.
+
+Başka bir Search Console aracı kullanıyorsanız bırakmayın: ham sayıları ona, görevi, kanıtını ve düzeltmeden sonra ne olduğunu AfterAudit'e
+sorun. Aynı sayfa için iki araç farklı sayı gösterebilir, çünkü bizimkiler belirli bir dönem için saklanmış sayılardır; yalnız aynı tarihleri
+karşılaştırın. İki aracın sayılarını toplamayın.
+
+Ayrıntı [gizlilik politikasında](https://afteraudit.com/tr/yasal/gizlilik-politikasi).
+
+## Sınırlar
+
+Günlük çağrı sayısı Radar'da 300, Pro'da 1.000; sayaç UTC gece yarısı sıfırlanır. AfterAudit sitenize hiçbir şey yazmaz. Düzenlemeyi Claude
+Code kendi deponuzda, siz onayladıktan sonra yapar.
+
+Lisans MIT.

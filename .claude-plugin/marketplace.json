@@ -1,0 +1,12 @@
+{
+  "name": "afteraudit-hesap",
+  "description": "AfterAudit for people with an account: your projects' tasks and evidence in Claude Code.",
+  "owner": { "name": "AfterAudit", "url": "https://afteraudit.com" },
+  "plugins": [
+    {
+      "name": "afteraudit-hesap",
+      "source": "./",
+      "description": "Read your AfterAudit tasks and evidence, apply a fix in your own repository with your approval, say it is live."
+    }
+  ]
+}

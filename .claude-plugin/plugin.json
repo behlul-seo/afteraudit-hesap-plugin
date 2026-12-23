@@ -1,0 +1,10 @@
+{
+  "name": "afteraudit-hesap",
+  "version": "0.1.0",
+  "description": "Your AfterAudit projects in Claude Code: the daily brief, a task's evidence, the fix with your approval, the check after it.",
+  "author": { "name": "AfterAudit", "url": "https://afteraudit.com" },
+  "homepage": "https://afteraudit.com",
+  "repository": "https://github.com/behlul-seo/afteraudit-hesap-plugin",
+  "license": "MIT",
+  "keywords": ["seo", "technical-seo", "mcp"]
+}

@@ -1,0 +1,78 @@
+# AfterAudit for Claude Code (with an account)
+
+[Türkçe](README.tr.md)
+
+Your AfterAudit projects in Claude Code: read a task and its evidence, apply the fix in your own repository with your approval, then let the
+next crawl check it. Looking for the free check that needs no account? That is a separate plugin:
+[behlul-seo/afteraudit-plugin](https://github.com/behlul-seo/afteraudit-plugin).
+
+## What you need
+
+- An AfterAudit account on a paid plan ([Radar or Pro](https://afteraudit.com/pricing)), with at least one project
+- Claude Code
+
+## Install
+
+```bash
+claude plugin install afteraudit-hesap --marketplace behlul-seo/afteraudit-hesap-plugin
+```
+
+The `--marketplace` flag needs Claude Code 2.1.292 or newer. Or, inside Claude Code: `/plugin marketplace add behlul-seo/afteraudit-hesap-plugin`,
+then `/plugin install afteraudit-hesap@afteraudit-hesap`.
+
+Then connect it to your account:
+
+1. In Claude Code open `/mcp`, choose `afteraudit-hesap` and sign in
+2. On the AfterAudit page choose the projects and the permissions, then allow
+
+Only the connection, without the skills: `claude mcp add --transport http afteraudit-hesap https://mcp.afteraudit.com/hesap`
+
+AfterAudit never asks for or sees your Claude account. You end a connection at any time on https://app.afteraudit.com/projects/connections
+
+## Skills
+
+| Skill                                       | What it does                                                   |
+| ------------------------------------------- | -------------------------------------------------------------- |
+| `/afteraudit-hesap:gunaydin`                | Today's brief: at most three fixes, and where past fixes stand |
+| `/afteraudit-hesap:gorev-uygula <task key>` | One task: evidence, plan, your yes, the edit, the checks       |
+| `/afteraudit-hesap:dogrula <task key>`      | Did a fix you made live hold in the newest crawl?              |
+| `/afteraudit-hesap:yonetici-ozeti`          | A short status for a manager, in plain words                   |
+
+## Tools
+
+| Tool                   | Permission     |                                                                 |
+| ---------------------- | -------------- | --------------------------------------------------------------- |
+| `projeler`             | `proje:oku`    | the projects of this connection                                 |
+| `gunluk_ozet`          | `gorev:oku`    | the daily brief                                                 |
+| `islerim`              | `gorev:oku`    | the fix tasks with their status                                 |
+| `gorev`                | `gorev:oku`    | one task's evidence file                                        |
+| `url_kaniti`           | `kanit:oku`    | what the crawl stored about one address                         |
+| `sinyaller`            | `kanit:oku`    | opportunity signals                                             |
+| `kanit_ara`            | `kanit:oku`    | search the crawl's addresses and findings                       |
+| `arama_verisi`         | `gsc:oku`      | our Search Console evidence per task, and the signals behind it |
+| `baglanti_plani`       | `gsc:oku`      | internal links ready to add, and the lists you approved         |
+| `beyan_et`             | `gorev:beyan`  | say a task is fixed (project owner only)                        |
+| `yeniden_kontrol_iste` | `kontrol:iste` | check a claim against the newest crawl (project owner only)     |
+
+`null` means unknown, never zero.
+
+## Your data
+
+The task and crawl data of the projects you choose goes to the application you connect, and so to the company behind it (Anthropic for
+Claude Code), under that company's terms.
+
+Search Console data leaves AfterAudit only through the tools with the `gsc:oku` permission. They may not be open yet; when they are, their one
+permission is never ticked for you, and they answer only for a project you own and connected with your own Google account.
+
+If you already use another Search Console tool, keep it: ask that tool for raw figures, and AfterAudit for the task, its evidence and what
+happened after the fix. The two may show different numbers for the same page, because ours are stored figures for a fixed period; compare
+them only for the same dates. Never add them together.
+
+Details: [privacy policy](https://afteraudit.com/legal/privacy).
+
+## Limits
+
+A day's calls are 300 on Radar and 1,000 on Pro; the count starts again at midnight UTC. AfterAudit never writes to your site: Claude Code
+edits your own repository, and only after your yes.
+
+MIT licensed.
