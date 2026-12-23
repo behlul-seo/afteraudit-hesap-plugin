@@ -26,6 +26,9 @@ Ardından hesabınıza bağlayın:
 
 Yalnız bağlantıyı isterseniz: `claude mcp add --transport http afteraudit-hesap https://mcp.afteraudit.com/hesap`
 
+Bu bağlantıyı daha önce tek başına eklediyseniz önce `claude mcp remove afteraudit-hesap` ile kaldırın. Dururken Claude Code eklentinin kendi
+bağlantısı yerine onu kullanır.
+
 AfterAudit, Claude hesabınızı istemez ve görmez. Bağlantıyı https://app.afteraudit.com/projects/connections sayfasından istediğiniz an
 kesebilirsiniz.
 
@@ -40,19 +43,20 @@ kesebilirsiniz.
 
 ## Araçlar
 
-| Araç                   | İzin           |                                                                |
-| ---------------------- | -------------- | -------------------------------------------------------------- |
-| `projeler`             | `proje:oku`    | bağlantının projeleri                                          |
-| `gunluk_ozet`          | `gorev:oku`    | günün özeti                                                    |
-| `islerim`              | `gorev:oku`    | düzeltme görevleri ve durumları                                |
-| `gorev`                | `gorev:oku`    | bir görevin kanıt dosyası                                      |
-| `url_kaniti`           | `kanit:oku`    | taramanın bir adres için sakladıkları                          |
-| `sinyaller`            | `kanit:oku`    | fırsat sinyalleri                                              |
-| `kanit_ara`            | `kanit:oku`    | taramadaki adreslerde ve bulgularda arama                      |
-| `arama_verisi`         | `gsc:oku`      | görev başına Search Console kanıtımız ve ona dayanan sinyaller |
-| `baglanti_plani`       | `gsc:oku`      | eklenmeye hazır iç bağlantılar ve onayladığınız listeler       |
-| `beyan_et`             | `gorev:beyan`  | bir görevi düzeltildi diye işaretlemek (yalnız proje sahibi)   |
-| `yeniden_kontrol_iste` | `kontrol:iste` | düzeltmeyi son taramayla karşılaştırmak (yalnız proje sahibi)  |
+| Araç                   | İzin           |                                                                    |
+| ---------------------- | -------------- | ------------------------------------------------------------------ |
+| `projeler`             | `proje:oku`    | bağlantının projeleri                                              |
+| `gunluk_ozet`          | `gorev:oku`    | günün özeti                                                        |
+| `islerim`              | `gorev:oku`    | düzeltme görevleri ve durumları                                    |
+| `gorev`                | `gorev:oku`    | bir görevin kanıt dosyası                                          |
+| `url_kaniti`           | `kanit:oku`    | taramanın bir adres için sakladıkları                              |
+| `sinyaller`            | `kanit:oku`    | fırsat sinyalleri                                                  |
+| `kanit_ara`            | `kanit:oku`    | taramadaki adreslerde ve bulgularda arama                          |
+| `arama_verisi`         | `gsc:oku`      | görev başına Search Console kanıtımız ve ona dayanan sinyaller     |
+| `baglanti_plani`       | `gsc:oku`      | eklenmeye hazır iç bağlantılar ve onayladığınız listeler           |
+| `yenileme_plani`       | `gsc:oku`      | Google'da ikinci sayfada çıkan sayfalarınız ve dört yenileme adımı |
+| `beyan_et`             | `gorev:beyan`  | bir görevi düzeltildi diye işaretlemek (yalnız proje sahibi)       |
+| `yeniden_kontrol_iste` | `kontrol:iste` | düzeltmeyi son taramayla karşılaştırmak (yalnız proje sahibi)      |
 
 `null` bilinmiyor demektir, sıfır demek değildir.
 

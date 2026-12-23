@@ -17,5 +17,5 @@ Read only. Write for a person who does not know SEO.
    - the one or two problems that matter most, in everyday words, with how many pages they touch,
    - what is needed from the manager, if anything.
 3. Every number must be one the tools returned. Write "not known" for `null`. No score, no forecast, no promise about traffic or ranking.
-4. Search Console figures are in `arama_verisi` only, and only if that tool is listed. Call it only when the user asks for traffic: it needs
+4. Search Console totals are in `arama_verisi` only, and only if that tool is listed. Call it only when the user asks for traffic: it needs
    a permission of its own. Otherwise point to the report in AfterAudit.

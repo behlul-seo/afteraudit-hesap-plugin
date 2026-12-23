@@ -27,6 +27,9 @@ Then connect it to your account:
 
 Only the connection, without the skills: `claude mcp add --transport http afteraudit-hesap https://mcp.afteraudit.com/hesap`
 
+Did you add that connection by itself before? Remove it first with `claude mcp remove afteraudit-hesap`: while it is there, Claude Code uses
+it instead of the plugin's own.
+
 AfterAudit never asks for or sees your Claude account. You end a connection at any time on https://app.afteraudit.com/projects/connections
 
 ## Skills
@@ -40,19 +43,20 @@ AfterAudit never asks for or sees your Claude account. You end a connection at a
 
 ## Tools
 
-| Tool                   | Permission     |                                                                 |
-| ---------------------- | -------------- | --------------------------------------------------------------- |
-| `projeler`             | `proje:oku`    | the projects of this connection                                 |
-| `gunluk_ozet`          | `gorev:oku`    | the daily brief                                                 |
-| `islerim`              | `gorev:oku`    | the fix tasks with their status                                 |
-| `gorev`                | `gorev:oku`    | one task's evidence file                                        |
-| `url_kaniti`           | `kanit:oku`    | what the crawl stored about one address                         |
-| `sinyaller`            | `kanit:oku`    | opportunity signals                                             |
-| `kanit_ara`            | `kanit:oku`    | search the crawl's addresses and findings                       |
-| `arama_verisi`         | `gsc:oku`      | our Search Console evidence per task, and the signals behind it |
-| `baglanti_plani`       | `gsc:oku`      | internal links ready to add, and the lists you approved         |
-| `beyan_et`             | `gorev:beyan`  | say a task is fixed (project owner only)                        |
-| `yeniden_kontrol_iste` | `kontrol:iste` | check a claim against the newest crawl (project owner only)     |
+| Tool                   | Permission     |                                                                  |
+| ---------------------- | -------------- | ---------------------------------------------------------------- |
+| `projeler`             | `proje:oku`    | the projects of this connection                                  |
+| `gunluk_ozet`          | `gorev:oku`    | the daily brief                                                  |
+| `islerim`              | `gorev:oku`    | the fix tasks with their status                                  |
+| `gorev`                | `gorev:oku`    | one task's evidence file                                         |
+| `url_kaniti`           | `kanit:oku`    | what the crawl stored about one address                          |
+| `sinyaller`            | `kanit:oku`    | opportunity signals                                              |
+| `kanit_ara`            | `kanit:oku`    | search the crawl's addresses and findings                        |
+| `arama_verisi`         | `gsc:oku`      | our Search Console evidence per task, and the signals behind it  |
+| `baglanti_plani`       | `gsc:oku`      | internal links ready to add, and the lists you approved          |
+| `yenileme_plani`       | `gsc:oku`      | pages on Google's second page and the four steps to refresh them |
+| `beyan_et`             | `gorev:beyan`  | say a task is fixed (project owner only)                         |
+| `yeniden_kontrol_iste` | `kontrol:iste` | check a claim against the newest crawl (project owner only)      |
 
 `null` means unknown, never zero.
 
