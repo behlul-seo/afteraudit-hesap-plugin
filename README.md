@@ -34,12 +34,12 @@ AfterAudit never asks for or sees your Claude account. You end a connection at a
 
 ## Skills
 
-| Skill                                       | What it does                                                   |
-| ------------------------------------------- | -------------------------------------------------------------- |
-| `/afteraudit-hesap:gunaydin`                | Today's brief: at most three fixes, and where past fixes stand |
-| `/afteraudit-hesap:gorev-uygula <task key>` | One task: evidence, plan, your yes, the edit, the checks       |
-| `/afteraudit-hesap:dogrula <task key>`      | Did a fix you made live hold in the newest crawl?              |
-| `/afteraudit-hesap:yonetici-ozeti`          | A short status for a manager, in plain words                   |
+| Skill                                       | What it does                                                                                        |
+| ------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| `/afteraudit-hesap:gunaydin`                | Today's brief: at most three fixes, and where past fixes stand                                      |
+| `/afteraudit-hesap:gorev-uygula <task key>` | One task: evidence, plan, your yes, the edit, the checks and, if you want one, a draft pull request |
+| `/afteraudit-hesap:dogrula <task key>`      | Did a fix you made live hold in the newest crawl?                                                   |
+| `/afteraudit-hesap:yonetici-ozeti`          | A short status for a manager, in plain words                                                        |
 
 ## Tools
 
