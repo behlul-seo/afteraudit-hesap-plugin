@@ -46,6 +46,7 @@ AfterAudit never asks for or sees your Claude account. You end a connection at a
 | Tool                   | Permission     |                                                                  |
 | ---------------------- | -------------- | ---------------------------------------------------------------- |
 | `projeler`             | `proje:oku`    | the projects of this connection                                  |
+| `bu_hafta`             | `gorev:oku`    | the last seven days of all your projects, most urgent first      |
 | `gunluk_ozet`          | `gorev:oku`    | the daily brief                                                  |
 | `islerim`              | `gorev:oku`    | the fix tasks with their status                                  |
 | `gorev`                | `gorev:oku`    | one task's evidence file                                         |

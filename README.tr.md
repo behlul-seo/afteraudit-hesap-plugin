@@ -46,6 +46,7 @@ kesebilirsiniz.
 | Araç                   | İzin           |                                                                    |
 | ---------------------- | -------------- | ------------------------------------------------------------------ |
 | `projeler`             | `proje:oku`    | bağlantının projeleri                                              |
+| `bu_hafta`             | `gorev:oku`    | bütün projelerinizin son yedi günü, en acili önce                  |
 | `gunluk_ozet`          | `gorev:oku`    | günün özeti                                                        |
 | `islerim`              | `gorev:oku`    | düzeltme görevleri ve durumları                                    |
 | `gorev`                | `gorev:oku`    | bir görevin kanıt dosyası                                          |

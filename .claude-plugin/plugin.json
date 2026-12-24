@@ -1,6 +1,6 @@
 {
   "name": "afteraudit-hesap",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Your AfterAudit projects in Claude Code: the daily brief, a task's evidence, the fix with your approval, the check after it.",
   "author": { "name": "AfterAudit", "url": "https://afteraudit.com" },
   "homepage": "https://afteraudit.com",
