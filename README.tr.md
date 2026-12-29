@@ -55,6 +55,8 @@ kesebilirsiniz.
 | `kanit_ara`              | `kanit:oku`    | taramadaki adreslerde ve bulgularda arama                                                            |
 | `tarama_degisiklikleri`  | `kanit:oku`    | son taramada bir öncekine göre ne değişti                                                            |
 | `dizin_durumu`           | `kanit:oku`    | dizine giremeyen adresler ve nedeni; Google'ın cevabı yalnız `gsc:oku` ile                           |
+| `site_haritalari`        | `kanit:oku`    | site haritaları ve robots.txt; Google'ın cevabı yalnız `gsc:oku` ile                                 |
+| `sayfa_listeleri`        | `kanit:oku`    | taramanın listeleri: başlık, H1, görsel, bağlantı, yönlendirme, yapılandırılmış veri, JavaScript     |
 | `site_hizi`              | `kanit:oku`    | gerçek ziyaretçilerle hız (Core Web Vitals); sayfa sayfa yalnız `gsc:oku` ile                        |
 | `yapay_zeka_gorunurlugu` | `kanit:oku`    | robots.txt'nin kapattığı yapay zeka robotları; Google'ın yapay zeka tıklamaları yalnız `gsc:oku` ile |
 | `kartlar`                | `kanit:oku`    | açık kartlar: ne bulundu, ne yapılacak (yalnız proje sahibi)                                         |

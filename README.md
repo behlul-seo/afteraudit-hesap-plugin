@@ -55,6 +55,8 @@ AfterAudit never asks for or sees your Claude account. You end a connection at a
 | `kanit_ara`              | `kanit:oku`    | search the crawl's addresses and findings                                              |
 | `tarama_degisiklikleri`  | `kanit:oku`    | what the newest crawl found different from the one before                              |
 | `dizin_durumu`           | `kanit:oku`    | addresses that may not be indexed and why; Google's answer only with `gsc:oku`         |
+| `site_haritalari`        | `kanit:oku`    | sitemaps and robots.txt; Google's answer only with `gsc:oku`                           |
+| `sayfa_listeleri`        | `kanit:oku`    | the crawl's lists: titles, H1, images, links, redirects, structured data, JavaScript   |
 | `site_hizi`              | `kanit:oku`    | speed for real visitors (Core Web Vitals); page by page only with `gsc:oku`            |
 | `yapay_zeka_gorunurlugu` | `kanit:oku`    | AI crawlers robots.txt shuts out; clicks from Google's AI surfaces only with `gsc:oku` |
 | `kartlar`                | `kanit:oku`    | the open cards: what was found, what to do (project owner only)                        |
