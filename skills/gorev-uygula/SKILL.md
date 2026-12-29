@@ -26,7 +26,8 @@ The user's own repository, the user's own approval. AfterAudit never writes to a
 
    A total with `totalIsFloor` true is "at least"; `null` is unknown. `withheld` does not say whether there is anything to see.
    If the user picked a card and not a task, read `kart` instead. A card is not reported with `beyan_et`: the user marks it in AfterAudit.
-   Approved internal links are in `baglanti_plani`: follow the `instruction` of the waiting round.
+   Approved internal links are in `baglanti_plani`: follow the `instruction` of the waiting round;
+   when it says `whole` false, call again with `round`.
 
 3. **Find the cause in this repository**: the template, the route, the redirect rule, the content file. If this repository does not build
    the site in the evidence, say so and stop.

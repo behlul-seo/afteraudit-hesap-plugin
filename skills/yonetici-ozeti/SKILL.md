@@ -9,7 +9,9 @@ allowed-tools: mcp__plugin_afteraudit-hesap_afteraudit-hesap__projeler, mcp__plu
 
 Read only. Write for a person who does not know SEO. Three calls are enough for the usual summary.
 
-1. **Which site:** as in the skill `gunaydin`.
+1. **Which site.** If the user named one ($ARGUMENTS), find it with `projeler`. Otherwise call `gunluk_ozet` without `project_id`; it answers
+   when the connection has one project. On `project_required` call `bu_hafta`, name the first project that needs something and ask whether to
+   open it. If that tool is not listed, show the list from `projeler` and ask.
 2. **Read**, one after the other:
    - `gunluk_ozet`: the date of the crawl, what matters most, where past fixes stand,
    - `islerim`: how many problems are open and how many pages they touch,

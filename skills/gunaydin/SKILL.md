@@ -7,7 +7,7 @@ allowed-tools: mcp__plugin_afteraudit-hesap_afteraudit-hesap__projeler, mcp__plu
 
 # Günaydın
 
-Read only. Change nothing in this skill. One call is enough for a person with one site.
+Read only. Change nothing. One call is enough for a person with one site.
 
 1. **Which site.** If the user named one ($ARGUMENTS), find it with `projeler`. Otherwise call `gunluk_ozet` without `project_id`. It
    answers when the connection has one project. On `project_required` call `bu_hafta`: show its projects in the order it returns, one line
