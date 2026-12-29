@@ -55,6 +55,7 @@ AfterAudit never asks for or sees your Claude account. You end a connection at a
 | `kanit_ara`            | `kanit:oku`    | search the crawl's addresses and findings                        |
 | `kartlar`              | `kanit:oku`    | the open cards: what was found, what to do (project owner only)  |
 | `kart`                 | `kanit:oku`    | one card's evidence, and how we will know that it worked         |
+| `is_sonuclari`         | `gorev:oku`    | what past work led to; clicks only with `gsc:oku`                |
 | `arama_verisi`         | `gsc:oku`      | our Search Console evidence per task, and the signals behind it  |
 | `baglanti_plani`       | `gsc:oku`      | internal links ready to add, and the lists you approved          |
 | `yenileme_plani`       | `gsc:oku`      | pages on Google's second page and the four steps to refresh them |
@@ -68,8 +69,8 @@ AfterAudit never asks for or sees your Claude account. You end a connection at a
 The task and crawl data of the projects you choose goes to the application you connect, and so to the company behind it (Anthropic for
 Claude Code), under that company's terms.
 
-Search Console data leaves AfterAudit only with the `gsc:oku` permission: through its own tools, and in the cards that rest on it. Its box is
-never ticked for you, and the data comes only for a project you own and connected with your own Google account.
+Search Console data leaves AfterAudit only with the `gsc:oku` permission: through its own tools, in the cards that rest on it and in the click
+results of past work. Its box is never ticked for you, and the data comes only for a project you own and connected with your own Google account.
 
 If you already use another Search Console tool, keep it: ask that tool for raw figures, and AfterAudit for the task, its evidence and what
 happened after the fix. The two may show different numbers for the same page, because ours are stored figures for a fixed period; compare

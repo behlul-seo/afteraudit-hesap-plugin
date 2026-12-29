@@ -55,6 +55,7 @@ kesebilirsiniz.
 | `kanit_ara`            | `kanit:oku`    | taramadaki adreslerde ve bulgularda arama                          |
 | `kartlar`              | `kanit:oku`    | açık kartlar: ne bulundu, ne yapılacak (yalnız proje sahibi)       |
 | `kart`                 | `kanit:oku`    | tek kartın kanıtı ve işe yaradığının nasıl anlaşılacağı            |
+| `is_sonuclari`         | `gorev:oku`    | yapılan işlerin sonucu; tıklama kısmı yalnız `gsc:oku` ile         |
 | `arama_verisi`         | `gsc:oku`      | görev başına Search Console kanıtımız ve ona dayanan sinyaller     |
 | `baglanti_plani`       | `gsc:oku`      | eklenmeye hazır iç bağlantılar ve onayladığınız listeler           |
 | `yenileme_plani`       | `gsc:oku`      | Google'da ikinci sayfada çıkan sayfalarınız ve dört yenileme adımı |
@@ -68,8 +69,8 @@ kesebilirsiniz.
 Seçtiğiniz projelerin görev ve tarama verisi, bağladığınız uygulamaya ve onu sunan şirkete gider (Claude Code için Anthropic). O şirket
 veriyi kendi koşullarına göre işler.
 
-Search Console verisi AfterAudit'ten yalnız `gsc:oku` izinli araçlarla ve ona dayanan kartlarla çıkar. İzin kutusu işaretsiz
-gelir; veri yalnız sahibi olduğunuz, Google hesabını da kendiniz bağladığınız projede gelir.
+Search Console verisi AfterAudit'ten yalnız `gsc:oku` izniyle çıkar: kendi araçlarında, ona dayanan kartlarda ve yapılan
+işlerin tıklama sonucunda. İzin kutusu işaretsiz gelir; veri yalnız sahibi olduğunuz, Google hesabını da kendiniz bağladığınız projede gelir.
 
 Başka bir Search Console aracı kullanıyorsanız bırakmayın: ham sayıları ona, görevi, kanıtını ve düzeltmeden sonra ne olduğunu AfterAudit'e
 sorun. Aynı sayfa için iki araç farklı sayı gösterebilir, çünkü bizimkiler belirli bir dönem için saklanmış sayılardır; yalnız aynı tarihleri
