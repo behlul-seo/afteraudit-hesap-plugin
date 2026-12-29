@@ -36,6 +36,7 @@ kesebilirsiniz.
 
 | Beceri                                            | Ne yapar                                                                                     |
 | ------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `/afteraudit-hesap:projeyi-devral`                | Asistanınızın hiç görmediği projeyi devralır: bilinenler, plan, sonra tek tek işler          |
 | `/afteraudit-hesap:gunaydin`                      | Günün özeti: en çok üç düzeltme ve eski düzeltmelerin durumu                                 |
 | `/afteraudit-hesap:gorev-uygula <görev anahtarı>` | Tek görev: kanıt, plan, onayınız, düzenleme, kontrol ve isterseniz taslak pull request       |
 | `/afteraudit-hesap:dogrula <görev anahtarı>`      | Yayına aldığınız düzeltme son taramada tutmuş mu                                             |
@@ -48,6 +49,7 @@ kesebilirsiniz.
 | ------------------------ | -------------- | ---------------------------------------------------------------------------------------------------- |
 | `projeler`               | `proje:oku`    | bağlantının projeleri                                                                                |
 | `bu_hafta`               | `gorev:oku`    | bütün projelerinizin son yedi günü, en acili önce                                                    |
+| `proje_devri`            | `proje:oku`    | projenin tamamı tek cevapta; her bölüm kendi izniyle gelir                                           |
 | `gunluk_ozet`            | `gorev:oku`    | günün özeti                                                                                          |
 | `islerim`                | `gorev:oku`    | düzeltme görevleri ve durumları                                                                      |
 | `gorev`                  | `gorev:oku`    | bir görevin kanıt dosyası                                                                            |

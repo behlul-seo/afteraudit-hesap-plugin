@@ -36,6 +36,7 @@ AfterAudit never asks for or sees your Claude account. You end a connection at a
 
 | Skill                                       | What it does                                                                                        |
 | ------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| `/afteraudit-hesap:projeyi-devral`          | Takes over a project your assistant has never seen: what is known, a plan, then one job at a time   |
 | `/afteraudit-hesap:gunaydin`                | Today's brief: at most three fixes, and where past fixes stand                                      |
 | `/afteraudit-hesap:gorev-uygula <task key>` | One task: evidence, plan, your yes, the edit, the checks and, if you want one, a draft pull request |
 | `/afteraudit-hesap:dogrula <task key>`      | Did a fix you made live hold in the newest crawl?                                                   |
@@ -48,6 +49,7 @@ AfterAudit never asks for or sees your Claude account. You end a connection at a
 | ------------------------ | -------------- | -------------------------------------------------------------------------------------- |
 | `projeler`               | `proje:oku`    | the projects of this connection                                                        |
 | `bu_hafta`               | `gorev:oku`    | the last seven days of all your projects, most urgent first                            |
+| `proje_devri`            | `proje:oku`    | the whole project handed over in one answer; each part with its own permission         |
 | `gunluk_ozet`            | `gorev:oku`    | the daily brief                                                                        |
 | `islerim`                | `gorev:oku`    | the fix tasks with their status                                                        |
 | `gorev`                  | `gorev:oku`    | one task's evidence file                                                               |
