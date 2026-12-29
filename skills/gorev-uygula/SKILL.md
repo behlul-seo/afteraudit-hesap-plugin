@@ -18,6 +18,7 @@ The user's own repository, the user's own approval. AfterAudit never writes to a
    | ---------------------------------------------- | ----------------------------------------------------------------------- |
    | everything the crawl stored about one page     | `url_kaniti` with its full address                                      |
    | is it one template? which other pages have it? | `sayfa_listeleri` with the `list` and `filter` that match the task      |
+   | which pages get few links, or none? how deep?  | `site_mimarisi` with `list`: least_linked, orphan_candidates or deepest |
    | why may this page not be indexed?              | `dizin_durumu`; ask the user before you change a deliberate noindex     |
    | is the sitemap or robots.txt the cause?        | `site_haritalari`                                                       |
    | since when? what was the value before?         | `tarama_degisiklikleri` with the `type`; `compared` false means unknown |
