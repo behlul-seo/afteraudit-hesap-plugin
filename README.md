@@ -43,24 +43,28 @@ AfterAudit never asks for or sees your Claude account. You end a connection at a
 
 ## Tools
 
-| Tool                   | Permission     |                                                                  |
-| ---------------------- | -------------- | ---------------------------------------------------------------- |
-| `projeler`             | `proje:oku`    | the projects of this connection                                  |
-| `bu_hafta`             | `gorev:oku`    | the last seven days of all your projects, most urgent first      |
-| `gunluk_ozet`          | `gorev:oku`    | the daily brief                                                  |
-| `islerim`              | `gorev:oku`    | the fix tasks with their status                                  |
-| `gorev`                | `gorev:oku`    | one task's evidence file                                         |
-| `url_kaniti`           | `kanit:oku`    | what the crawl stored about one address                          |
-| `sinyaller`            | `kanit:oku`    | opportunity signals                                              |
-| `kanit_ara`            | `kanit:oku`    | search the crawl's addresses and findings                        |
-| `kartlar`              | `kanit:oku`    | the open cards: what was found, what to do (project owner only)  |
-| `kart`                 | `kanit:oku`    | one card's evidence, and how we will know that it worked         |
-| `is_sonuclari`         | `gorev:oku`    | what past work led to; clicks only with `gsc:oku`                |
-| `arama_verisi`         | `gsc:oku`      | our Search Console evidence per task, and the signals behind it  |
-| `baglanti_plani`       | `gsc:oku`      | internal links ready to add, and the lists you approved          |
-| `yenileme_plani`       | `gsc:oku`      | pages on Google's second page and the four steps to refresh them |
-| `beyan_et`             | `gorev:beyan`  | say a task is fixed (project owner only)                         |
-| `yeniden_kontrol_iste` | `kontrol:iste` | check a claim against the newest crawl (project owner only)      |
+| Tool                     | Permission     |                                                                                        |
+| ------------------------ | -------------- | -------------------------------------------------------------------------------------- |
+| `projeler`               | `proje:oku`    | the projects of this connection                                                        |
+| `bu_hafta`               | `gorev:oku`    | the last seven days of all your projects, most urgent first                            |
+| `gunluk_ozet`            | `gorev:oku`    | the daily brief                                                                        |
+| `islerim`                | `gorev:oku`    | the fix tasks with their status                                                        |
+| `gorev`                  | `gorev:oku`    | one task's evidence file                                                               |
+| `url_kaniti`             | `kanit:oku`    | what the crawl stored about one address                                                |
+| `sinyaller`              | `kanit:oku`    | opportunity signals                                                                    |
+| `kanit_ara`              | `kanit:oku`    | search the crawl's addresses and findings                                              |
+| `tarama_degisiklikleri`  | `kanit:oku`    | what the newest crawl found different from the one before                              |
+| `dizin_durumu`           | `kanit:oku`    | addresses that may not be indexed and why; Google's answer only with `gsc:oku`         |
+| `site_hizi`              | `kanit:oku`    | speed for real visitors (Core Web Vitals); page by page only with `gsc:oku`            |
+| `yapay_zeka_gorunurlugu` | `kanit:oku`    | AI crawlers robots.txt shuts out; clicks from Google's AI surfaces only with `gsc:oku` |
+| `kartlar`                | `kanit:oku`    | the open cards: what was found, what to do (project owner only)                        |
+| `kart`                   | `kanit:oku`    | one card's evidence, and how we will know that it worked                               |
+| `is_sonuclari`           | `gorev:oku`    | what past work led to; clicks only with `gsc:oku`                                      |
+| `arama_verisi`           | `gsc:oku`      | our Search Console evidence per task, and the signals behind it                        |
+| `baglanti_plani`         | `gsc:oku`      | internal links ready to add, and the lists you approved                                |
+| `yenileme_plani`         | `gsc:oku`      | pages on Google's second page and the four steps to refresh them                       |
+| `beyan_et`               | `gorev:beyan`  | say a task is fixed (project owner only)                                               |
+| `yeniden_kontrol_iste`   | `kontrol:iste` | check a claim against the newest crawl (project owner only)                            |
 
 `null` means unknown, never zero.
 
@@ -69,8 +73,8 @@ AfterAudit never asks for or sees your Claude account. You end a connection at a
 The task and crawl data of the projects you choose goes to the application you connect, and so to the company behind it (Anthropic for
 Claude Code), under that company's terms.
 
-Search Console data leaves AfterAudit only with the `gsc:oku` permission: through its own tools, in the cards that rest on it and in the click
-results of past work. Its box is never ticked for you, and the data comes only for a project you own and connected with your own Google account.
+Search Console data leaves AfterAudit only with the `gsc:oku` permission: through its own tools, in the cards that rest on it, in the click results
+of past work and where the table says "only with `gsc:oku`". Its box is never ticked for you, and the data comes only for a project you own and connected with your own Google account.
 
 If you already use another Search Console tool, keep it: ask that tool for raw figures, and AfterAudit for the task, its evidence and what
 happened after the fix. The two may show different numbers for the same page, because ours are stored figures for a fixed period; compare
