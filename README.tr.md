@@ -34,12 +34,13 @@ kesebilirsiniz.
 
 ## Beceriler
 
-| Beceri                                            | Ne yapar                                                                               |
-| ------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| `/afteraudit-hesap:gunaydin`                      | Günün özeti: en çok üç düzeltme ve eski düzeltmelerin durumu                           |
-| `/afteraudit-hesap:gorev-uygula <görev anahtarı>` | Tek görev: kanıt, plan, onayınız, düzenleme, kontrol ve isterseniz taslak pull request |
-| `/afteraudit-hesap:dogrula <görev anahtarı>`      | Yayına aldığınız düzeltme son taramada tutmuş mu                                       |
-| `/afteraudit-hesap:yonetici-ozeti`                | Yöneticiniz için kısa durum özeti                                                      |
+| Beceri                                            | Ne yapar                                                                                     |
+| ------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `/afteraudit-hesap:gunaydin`                      | Günün özeti: en çok üç düzeltme ve eski düzeltmelerin durumu                                 |
+| `/afteraudit-hesap:gorev-uygula <görev anahtarı>` | Tek görev: kanıt, plan, onayınız, düzenleme, kontrol ve isterseniz taslak pull request       |
+| `/afteraudit-hesap:dogrula <görev anahtarı>`      | Yayına aldığınız düzeltme son taramada tutmuş mu                                             |
+| `/afteraudit-hesap:yayin-sonrasi`                 | Yayından sonra son taramada ne değişti, ne bozuldu; karşılaştıracak tarama yoksa bunu söyler |
+| `/afteraudit-hesap:yonetici-ozeti`                | Yöneticiniz için kısa durum özeti                                                            |
 
 ## Araçlar
 
