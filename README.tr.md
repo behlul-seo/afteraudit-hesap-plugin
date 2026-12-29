@@ -68,8 +68,8 @@ kesebilirsiniz.
 Seçtiğiniz projelerin görev ve tarama verisi, bağladığınız uygulamaya ve onu sunan şirkete gider (Claude Code için Anthropic). O şirket
 veriyi kendi koşullarına göre işler.
 
-Search Console verisi AfterAudit'ten yalnız `gsc:oku` izinli araçlarla çıkar. Bu araçlar henüz açılmamış olabilir. Açıldığında
-izinleri işaretsiz gelir ve yalnız sahibi olduğunuz, Google hesabını da kendiniz bağladığınız projede cevap verirler.
+Search Console verisi AfterAudit'ten yalnız `gsc:oku` izinli araçlarla ve ona dayanan kartlarla çıkar. İzin kutusu işaretsiz
+gelir; veri yalnız sahibi olduğunuz, Google hesabını da kendiniz bağladığınız projede gelir.
 
 Başka bir Search Console aracı kullanıyorsanız bırakmayın: ham sayıları ona, görevi, kanıtını ve düzeltmeden sonra ne olduğunu AfterAudit'e
 sorun. Aynı sayfa için iki araç farklı sayı gösterebilir, çünkü bizimkiler belirli bir dönem için saklanmış sayılardır; yalnız aynı tarihleri

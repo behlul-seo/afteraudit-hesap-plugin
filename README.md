@@ -68,8 +68,8 @@ AfterAudit never asks for or sees your Claude account. You end a connection at a
 The task and crawl data of the projects you choose goes to the application you connect, and so to the company behind it (Anthropic for
 Claude Code), under that company's terms.
 
-Search Console data leaves AfterAudit only through the tools with the `gsc:oku` permission. They may not be open yet; when they are, their one
-permission is never ticked for you, and they answer only for a project you own and connected with your own Google account.
+Search Console data leaves AfterAudit only with the `gsc:oku` permission: through its own tools, and in the cards that rest on it. Its box is
+never ticked for you, and the data comes only for a project you own and connected with your own Google account.
 
 If you already use another Search Console tool, keep it: ask that tool for raw figures, and AfterAudit for the task, its evidence and what
 happened after the fix. The two may show different numbers for the same page, because ours are stored figures for a fixed period; compare
