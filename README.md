@@ -53,6 +53,8 @@ AfterAudit never asks for or sees your Claude account. You end a connection at a
 | `url_kaniti`           | `kanit:oku`    | what the crawl stored about one address                          |
 | `sinyaller`            | `kanit:oku`    | opportunity signals                                              |
 | `kanit_ara`            | `kanit:oku`    | search the crawl's addresses and findings                        |
+| `kartlar`              | `kanit:oku`    | the open cards: what was found, what to do (project owner only)  |
+| `kart`                 | `kanit:oku`    | one card's evidence, and how we will know that it worked         |
 | `arama_verisi`         | `gsc:oku`      | our Search Console evidence per task, and the signals behind it  |
 | `baglanti_plani`       | `gsc:oku`      | internal links ready to add, and the lists you approved          |
 | `yenileme_plani`       | `gsc:oku`      | pages on Google's second page and the four steps to refresh them |

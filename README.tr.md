@@ -53,6 +53,8 @@ kesebilirsiniz.
 | `url_kaniti`           | `kanit:oku`    | taramanın bir adres için sakladıkları                              |
 | `sinyaller`            | `kanit:oku`    | fırsat sinyalleri                                                  |
 | `kanit_ara`            | `kanit:oku`    | taramadaki adreslerde ve bulgularda arama                          |
+| `kartlar`              | `kanit:oku`    | açık kartlar: ne bulundu, ne yapılacak (yalnız proje sahibi)       |
+| `kart`                 | `kanit:oku`    | tek kartın kanıtı ve işe yaradığının nasıl anlaşılacağı            |
 | `arama_verisi`         | `gsc:oku`      | görev başına Search Console kanıtımız ve ona dayanan sinyaller     |
 | `baglanti_plani`       | `gsc:oku`      | eklenmeye hazır iç bağlantılar ve onayladığınız listeler           |
 | `yenileme_plani`       | `gsc:oku`      | Google'da ikinci sayfada çıkan sayfalarınız ve dört yenileme adımı |
