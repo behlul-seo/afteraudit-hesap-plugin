@@ -29,8 +29,7 @@ The user's own repository, the user's own approval. AfterAudit never writes to a
 
    A page found that way only fits by name: offer it as a question, the user opens it and decides.
    A total with `totalIsFloor` true is "at least"; `null` is unknown. `withheld` does not say whether there is anything to see.
-   If the user picked a card and not a task, read `kart` instead. A card is not reported with `beyan_et`: the user marks it in AfterAudit.
-   When they say that its work is live, offer to note that with `kart_karari` (`applied`), if it is listed; it is a mark and closes nothing.
+   If the user picked a card and not a task, follow the skill `kart-uygula` instead.
    Approved internal links are in `baglanti_plani`: follow the `instruction` of the waiting round;
    when it says `whole` false, call again with `round`.
 

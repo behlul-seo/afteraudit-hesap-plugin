@@ -34,14 +34,15 @@ AfterAudit never asks for or sees your Claude account. You end a connection at a
 
 ## Skills
 
-| Skill                                       | What it does                                                                                        |
-| ------------------------------------------- | --------------------------------------------------------------------------------------------------- |
-| `/afteraudit-hesap:projeyi-devral`          | Takes over a project your assistant has never seen: what is known, a plan, then one job at a time   |
-| `/afteraudit-hesap:gunaydin`                | Today's brief: at most three fixes, and where past fixes stand                                      |
-| `/afteraudit-hesap:gorev-uygula <task key>` | One task: evidence, plan, your yes, the edit, the checks and, if you want one, a draft pull request |
-| `/afteraudit-hesap:dogrula <task key>`      | Did a fix you made live hold in the newest crawl?                                                   |
-| `/afteraudit-hesap:yayin-sonrasi`           | After a release: what the newest crawl found changed or broken, or that no crawl can tell yet       |
-| `/afteraudit-hesap:yonetici-ozeti`          | A short status for a manager, in plain words                                                        |
+| Skill                                       | What it does                                                                                                |
+| ------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `/afteraudit-hesap:projeyi-devral`          | Takes over a project your assistant has never seen: what is known, a plan, then one job at a time           |
+| `/afteraudit-hesap:gunaydin`                | Today's brief: at most three fixes, and where past fixes stand                                              |
+| `/afteraudit-hesap:gorev-uygula <task key>` | One task: evidence, plan, your yes, the edit, the checks and, if you want one, a draft pull request         |
+| `/afteraudit-hesap:kart-uygula <card id>`   | One card: the same safe steps; on a card that asks for research it changes nothing and writes what it found |
+| `/afteraudit-hesap:dogrula <task key>`      | Did a fix you made live hold in the newest crawl?                                                           |
+| `/afteraudit-hesap:yayin-sonrasi`           | After a release: what the newest crawl found changed or broken, or that no crawl can tell yet               |
+| `/afteraudit-hesap:yonetici-ozeti`          | A short status for a manager, in plain words                                                                |
 
 ## Tools
 
@@ -64,7 +65,7 @@ AfterAudit never asks for or sees your Claude account. You end a connection at a
 | `site_hizi`              | `kanit:oku`    | speed for real visitors (Core Web Vitals); page by page only with `gsc:oku`                    |
 | `yapay_zeka_gorunurlugu` | `kanit:oku`    | AI crawlers robots.txt shuts out; clicks from Google's AI surfaces only with `gsc:oku`         |
 | `kartlar`                | `kanit:oku`    | the open cards: what was found, what to do (project owner only)                                |
-| `kart`                   | `kanit:oku`    | one card's evidence, and how we will know that it worked                                       |
+| `kart`                   | `kanit:oku`    | one card as a job: addresses, today and proposed, what stays, what is unknown, its evidence    |
 | `is_sonuclari`           | `gorev:oku`    | what past work led to; clicks only with `gsc:oku`                                              |
 | `arama_verisi`           | `gsc:oku`      | our Search Console evidence per task, and the signals behind it                                |
 | `baglanti_plani`         | `gsc:oku`      | internal links ready to add, and the lists you approved                                        |

@@ -34,14 +34,15 @@ kesebilirsiniz.
 
 ## Beceriler
 
-| Beceri                                            | Ne yapar                                                                                     |
-| ------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| `/afteraudit-hesap:projeyi-devral`                | Asistanınızın hiç görmediği projeyi devralır: bilinenler, plan, sonra tek tek işler          |
-| `/afteraudit-hesap:gunaydin`                      | Günün özeti: en çok üç düzeltme ve eski düzeltmelerin durumu                                 |
-| `/afteraudit-hesap:gorev-uygula <görev anahtarı>` | Tek görev: kanıt, plan, onayınız, düzenleme, kontrol ve isterseniz taslak pull request       |
-| `/afteraudit-hesap:dogrula <görev anahtarı>`      | Yayına aldığınız düzeltme son taramada tutmuş mu                                             |
-| `/afteraudit-hesap:yayin-sonrasi`                 | Yayından sonra son taramada ne değişti, ne bozuldu; karşılaştıracak tarama yoksa bunu söyler |
-| `/afteraudit-hesap:yonetici-ozeti`                | Yöneticiniz için kısa durum özeti                                                            |
+| Beceri                                            | Ne yapar                                                                                         |
+| ------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| `/afteraudit-hesap:projeyi-devral`                | Asistanınızın hiç görmediği projeyi devralır: bilinenler, plan, sonra tek tek işler              |
+| `/afteraudit-hesap:gunaydin`                      | Günün özeti: en çok üç düzeltme ve eski düzeltmelerin durumu                                     |
+| `/afteraudit-hesap:gorev-uygula <görev anahtarı>` | Tek görev: kanıt, plan, onayınız, düzenleme, kontrol ve isterseniz taslak pull request           |
+| `/afteraudit-hesap:kart-uygula <kart no>`         | Tek kart: aynı güvenli adımlar; araştırma isteyen kartta hiçbir şey değiştirmez, bulduğunu yazar |
+| `/afteraudit-hesap:dogrula <görev anahtarı>`      | Yayına aldığınız düzeltme son taramada tutmuş mu                                                 |
+| `/afteraudit-hesap:yayin-sonrasi`                 | Yayından sonra son taramada ne değişti, ne bozuldu; karşılaştıracak tarama yoksa bunu söyler     |
+| `/afteraudit-hesap:yonetici-ozeti`                | Yöneticiniz için kısa durum özeti                                                                |
 
 ## Araçlar
 
@@ -64,7 +65,7 @@ kesebilirsiniz.
 | `site_hizi`              | `kanit:oku`    | gerçek ziyaretçilerle hız (Core Web Vitals); sayfa sayfa yalnız `gsc:oku` ile                           |
 | `yapay_zeka_gorunurlugu` | `kanit:oku`    | robots.txt'nin kapattığı yapay zeka robotları; Google'ın yapay zeka tıklamaları yalnız `gsc:oku` ile    |
 | `kartlar`                | `kanit:oku`    | açık kartlar: ne bulundu, ne yapılacak (yalnız proje sahibi)                                            |
-| `kart`                   | `kanit:oku`    | tek kartın kanıtı ve işe yaradığının nasıl anlaşılacağı                                                 |
+| `kart`                   | `kanit:oku`    | tek kart iş olarak: adresler, bugün ve öneri, aynı kalacaklar, bilinmeyenler, kanıt                     |
 | `is_sonuclari`           | `gorev:oku`    | yapılan işlerin sonucu; tıklama kısmı yalnız `gsc:oku` ile                                              |
 | `arama_verisi`           | `gsc:oku`      | görev başına Search Console kanıtımız ve ona dayanan sinyaller                                          |
 | `baglanti_plani`         | `gsc:oku`      | eklenmeye hazır iç bağlantılar ve onayladığınız listeler                                                |

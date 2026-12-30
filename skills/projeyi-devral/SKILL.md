@@ -25,9 +25,8 @@ a site; every change is made here, with the user.
    The exact change of the first job may stand under the plan. Ask one question: whether to begin with it, or with which other job. Then wait.
    If the user only wants a report, use the skill `yonetici-ozeti` instead and offer no job.
 4. **Do one job.** For a task follow the skill `gorev-uygula` with its `task_key`: evidence, a plan for this job, the user's yes, the change, the
-   project's own checks. For a card read `kart` with its `card_id` first (`addresses` names the tool that has its pages), then the same steps;
-   the user marks a card as done in AfterAudit. When they say that its work is live, offer to note that with `kart_karari` (`applied`): a mark
-   that closes nothing and measures nothing. One yes is for one job. When the user publishes several jobs together, ask every open question before that. Do not ask again for what the user has already told you.
+   project's own checks. For a card follow the skill `kart-uygula` with its `card_id`; one that asks for research changes nothing. Work
+   on a card closes nothing and measures nothing by itself: the user marks it in AfterAudit. One yes is for one job. When the user publishes several jobs together, ask every open question before that. Do not ask again for what the user has already told you.
 5. **Claim it only when it is live.** `gorev-uygula` asks whether the change is on the site. Without that yes the job stays open: write it down
    as "changed, not live yet" and do not count it as done.
 6. **Check it.** A claim is measured by a crawl that starts after it, and the user starts that crawl in AfterAudit: best once, when the
