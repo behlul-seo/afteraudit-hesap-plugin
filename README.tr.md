@@ -24,7 +24,7 @@ Ardından hesabınıza bağlayın:
 1. Claude Code'da `/mcp` yazın, `afteraudit-hesap` satırını seçip giriş yapın
 2. Açılan AfterAudit sayfasında projeleri ve izinleri seçip izin verin
 
-Yalnız bağlantıyı isterseniz: `claude mcp add --transport http afteraudit-hesap https://mcp.afteraudit.com/hesap`
+Yalnız bağlantıyı isterseniz: `claude mcp add --transport http --scope user afteraudit-hesap https://mcp.afteraudit.com/hesap`
 
 Bu bağlantıyı daha önce tek başına eklediyseniz önce `claude mcp remove afteraudit-hesap` ile kaldırın. Dururken Claude Code eklentinin kendi
 bağlantısı yerine onu kullanır.
@@ -45,32 +45,34 @@ kesebilirsiniz.
 
 ## Araçlar
 
-| Araç                     | İzin           |                                                                                                      |
-| ------------------------ | -------------- | ---------------------------------------------------------------------------------------------------- |
-| `projeler`               | `proje:oku`    | bağlantının projeleri                                                                                |
-| `bu_hafta`               | `gorev:oku`    | bütün projelerinizin son yedi günü, en acili önce                                                    |
-| `proje_devri`            | `proje:oku`    | projenin tamamı tek cevapta; her bölüm kendi izniyle gelir                                           |
-| `gunluk_ozet`            | `gorev:oku`    | günün özeti                                                                                          |
-| `islerim`                | `gorev:oku`    | düzeltme görevleri ve durumları                                                                      |
-| `gorev`                  | `gorev:oku`    | bir görevin kanıt dosyası                                                                            |
-| `url_kaniti`             | `kanit:oku`    | taramanın bir adres için sakladıkları                                                                |
-| `sinyaller`              | `kanit:oku`    | fırsat sinyalleri                                                                                    |
-| `kanit_ara`              | `kanit:oku`    | taramadaki adreslerde ve bulgularda arama                                                            |
-| `tarama_degisiklikleri`  | `kanit:oku`    | son taramada bir öncekine göre ne değişti                                                            |
-| `dizin_durumu`           | `kanit:oku`    | dizine giremeyen adresler ve nedeni; Google'ın cevabı yalnız `gsc:oku` ile                           |
-| `site_haritalari`        | `kanit:oku`    | site haritaları ve robots.txt; Google'ın cevabı yalnız `gsc:oku` ile                                 |
-| `sayfa_listeleri`        | `kanit:oku`    | taramanın listeleri: başlık, H1, görsel, bağlantı, yönlendirme, yapılandırılmış veri, JavaScript     |
-| `site_mimarisi`          | `kanit:oku`    | bölümler, derinlik, en az bağlantı alan sayfalar; yetim adaylar yalnız tam taramada                  |
-| `site_hizi`              | `kanit:oku`    | gerçek ziyaretçilerle hız (Core Web Vitals); sayfa sayfa yalnız `gsc:oku` ile                        |
-| `yapay_zeka_gorunurlugu` | `kanit:oku`    | robots.txt'nin kapattığı yapay zeka robotları; Google'ın yapay zeka tıklamaları yalnız `gsc:oku` ile |
-| `kartlar`                | `kanit:oku`    | açık kartlar: ne bulundu, ne yapılacak (yalnız proje sahibi)                                         |
-| `kart`                   | `kanit:oku`    | tek kartın kanıtı ve işe yaradığının nasıl anlaşılacağı                                              |
-| `is_sonuclari`           | `gorev:oku`    | yapılan işlerin sonucu; tıklama kısmı yalnız `gsc:oku` ile                                           |
-| `arama_verisi`           | `gsc:oku`      | görev başına Search Console kanıtımız ve ona dayanan sinyaller                                       |
-| `baglanti_plani`         | `gsc:oku`      | eklenmeye hazır iç bağlantılar ve onayladığınız listeler                                             |
-| `yenileme_plani`         | `gsc:oku`      | Google'da ikinci sayfada çıkan sayfalarınız ve dört yenileme adımı                                   |
-| `beyan_et`               | `gorev:beyan`  | bir görevi düzeltildi diye işaretlemek (yalnız proje sahibi)                                         |
-| `yeniden_kontrol_iste`   | `kontrol:iste` | düzeltmeyi son taramayla karşılaştırmak (yalnız proje sahibi)                                        |
+| Araç                     | İzin           |                                                                                                         |
+| ------------------------ | -------------- | ------------------------------------------------------------------------------------------------------- |
+| `projeler`               | `proje:oku`    | bağlantının projeleri                                                                                   |
+| `bu_hafta`               | `gorev:oku`    | bütün projelerinizin son yedi günü, en acili önce                                                       |
+| `proje_devri`            | `proje:oku`    | projenin tamamı tek cevapta; her bölüm kendi izniyle gelir                                              |
+| `gunluk_ozet`            | `gorev:oku`    | günün özeti                                                                                             |
+| `islerim`                | `gorev:oku`    | düzeltme görevleri ve durumları                                                                         |
+| `gorev`                  | `gorev:oku`    | bir görevin kanıt dosyası                                                                               |
+| `url_kaniti`             | `kanit:oku`    | taramanın bir adres için sakladıkları                                                                   |
+| `sinyaller`              | `kanit:oku`    | fırsat sinyalleri                                                                                       |
+| `kanit_ara`              | `kanit:oku`    | taramadaki adreslerde ve bulgularda arama                                                               |
+| `tarama_degisiklikleri`  | `kanit:oku`    | son taramada bir öncekine göre ne değişti                                                               |
+| `dizin_durumu`           | `kanit:oku`    | dizine giremeyen adresler ve nedeni; Google'ın cevabı yalnız `gsc:oku` ile                              |
+| `site_haritalari`        | `kanit:oku`    | site haritaları ve robots.txt; Google'ın cevabı yalnız `gsc:oku` ile                                    |
+| `sayfa_listeleri`        | `kanit:oku`    | taramanın listeleri: başlık, H1, görsel, bağlantı, yönlendirme, yapılandırılmış veri, JavaScript        |
+| `site_mimarisi`          | `kanit:oku`    | bölümler, derinlik, en az bağlantı alan sayfalar; yetim adaylar yalnız tam taramada                     |
+| `site_hizi`              | `kanit:oku`    | gerçek ziyaretçilerle hız (Core Web Vitals); sayfa sayfa yalnız `gsc:oku` ile                           |
+| `yapay_zeka_gorunurlugu` | `kanit:oku`    | robots.txt'nin kapattığı yapay zeka robotları; Google'ın yapay zeka tıklamaları yalnız `gsc:oku` ile    |
+| `kartlar`                | `kanit:oku`    | açık kartlar: ne bulundu, ne yapılacak (yalnız proje sahibi)                                            |
+| `kart`                   | `kanit:oku`    | tek kartın kanıtı ve işe yaradığının nasıl anlaşılacağı                                                 |
+| `is_sonuclari`           | `gorev:oku`    | yapılan işlerin sonucu; tıklama kısmı yalnız `gsc:oku` ile                                              |
+| `arama_verisi`           | `gsc:oku`      | görev başına Search Console kanıtımız ve ona dayanan sinyaller                                          |
+| `baglanti_plani`         | `gsc:oku`      | eklenmeye hazır iç bağlantılar ve onayladığınız listeler                                                |
+| `yenileme_plani`         | `gsc:oku`      | Google'da ikinci sayfada çıkan sayfalarınız ve dört yenileme adımı                                      |
+| `beyan_et`               | `gorev:beyan`  | bir görevi düzeltildi diye işaretlemek (yalnız proje sahibi)                                            |
+| `yeniden_kontrol_iste`   | `kontrol:iste` | düzeltmeyi son taramayla karşılaştırmak (yalnız proje sahibi)                                           |
+| `not_birak`              | `is:bildir`    | bir göreve ya da karta not bırakmak (yalnız proje sahibi)                                               |
+| `kart_karari`            | `is:bildir`    | karttaki kararınızı iletmek: sonraya bırak, bize uymuyor; ya da uygulandı işareti (yalnız proje sahibi) |
 
 `null` bilinmiyor demektir, sıfır demek değildir.
 
@@ -85,6 +87,9 @@ tıklama sonucunda ve yukarıda "yalnız `gsc:oku` ile" yazan yerlerde. İzin ku
 Başka bir Search Console aracı kullanıyorsanız bırakmayın: ham sayıları ona, görevi, kanıtını ve düzeltmeden sonra ne olduğunu AfterAudit'e
 sorun. Aynı sayfa için iki araç farklı sayı gösterebilir, çünkü bizimkiler belirli bir dönem için saklanmış sayılardır; yalnız aynı tarihleri
 karşılaştırın. İki aracın sayılarını toplamayın.
+
+Not ve kart kararı yalnız `is:bildir` izniyle yazılır; onun kutusu da işaretsiz gelir. Tarihi ve uygulamanın adıyla AfterAudit projenizde
+durur, projeye erişimi olan herkes görür. Notu silebilir, işareti geri alabilirsiniz.
 
 Ayrıntı [gizlilik politikasında](https://afteraudit.com/tr/yasal/gizlilik-politikasi).
 
