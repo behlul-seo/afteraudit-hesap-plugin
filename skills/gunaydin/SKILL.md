@@ -11,8 +11,8 @@ Read only. Change nothing. One call is enough for a person with one site.
 
 1. **Which site.** If the user named one ($ARGUMENTS), find it with `projeler`. Otherwise call `gunluk_ozet` without `project_id`. It
    answers when the connection has one project. On `project_required` call `bu_hafta`: show its projects in the order it returns, one line
-   each with what waits there, suggest the first one that needs something and ask which to open. If that tool is not listed, show the list
-   from `projeler` and ask.
+   each with what waits there. When only one of them has a finished crawl, go on with that one and say what the others wait for; otherwise
+   suggest the first one that needs something and ask which to open. If that tool is not listed, show the list from `projeler` and ask.
 2. **The brief.** Call `gunluk_ozet` with `lang` in the user's language (`tr` or `en`), unless step 1 already did.
 3. **Show it as it is:** the date of the crawl, the fixes with the exact pages and the proposed change, then where past fixes stand.
    Keep every number as returned. `null` or "unknown" is unknown, never zero. When the crawl is old or a newer one is running, say so first.

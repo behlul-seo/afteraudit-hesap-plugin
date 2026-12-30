@@ -10,6 +10,9 @@ bir sonraki tarama ölçsün. Hesap istemeyen ücretsiz kontrol ayrı bir eklent
 
 Ücretli planda ([Radar ya da Pro](https://afteraudit.com/tr/fiyatlar)) bir AfterAudit hesabı, en az bir proje ve Claude Code.
 
+Düzeltme görevleri ve tarama kanıtı bitmiş bir site taramasından gelir. Taramayı AfterAudit'te siz başlatırsınız; yeni tarama Pro planında var,
+Radar'da yok.
+
 ## Kurulum
 
 ```bash
@@ -21,8 +24,10 @@ claude plugin install afteraudit-hesap --marketplace behlul-seo/afteraudit-hesap
 
 Ardından hesabınıza bağlayın:
 
-1. Claude Code'da `/mcp` yazın, `afteraudit-hesap` satırını seçip giriş yapın
+1. Claude Code'u sitenizin dosyalarının olduğu klasörde açın (açıksa kapatıp yeniden açın), `/mcp` yazın, `afteraudit-hesap` satırını seçip
+   giriş yapın
 2. Açılan AfterAudit sayfasında projeleri ve izinleri seçip izin verin
+3. Claude Code'a dönüp `/afteraudit-hesap:gunaydin` yazın: günün özetini gösterir, hiçbir şeyi değiştirmez
 
 Yalnız bağlantıyı isterseniz: `claude mcp add --transport http --scope user afteraudit-hesap https://mcp.afteraudit.com/hesap`
 

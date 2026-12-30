@@ -10,6 +10,7 @@ next crawl check it. Looking for the free check that needs no account? That is a
 
 - An AfterAudit account on a paid plan ([Radar or Pro](https://afteraudit.com/pricing)), with at least one project
 - Claude Code
+- For fix tasks and crawl evidence, a finished crawl of the site. You start it in AfterAudit; new crawls are part of Pro, not of Radar
 
 ## Install
 
@@ -22,8 +23,10 @@ then `/plugin install afteraudit-hesap@afteraudit-hesap`.
 
 Then connect it to your account:
 
-1. In Claude Code open `/mcp`, choose `afteraudit-hesap` and sign in
+1. Open Claude Code in the folder with your site's files (if it is open, close it and open it again), type `/mcp`, choose `afteraudit-hesap`
+   and sign in
 2. On the AfterAudit page choose the projects and the permissions, then allow
+3. Back in Claude Code type `/afteraudit-hesap:gunaydin`: it shows today's brief and changes nothing
 
 Only the connection, without the skills: `claude mcp add --transport http --scope user afteraudit-hesap https://mcp.afteraudit.com/hesap`
 
