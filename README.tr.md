@@ -10,8 +10,8 @@ bir sonraki tarama ölçsün. Hesap istemeyen ücretsiz kontrol ayrı bir eklent
 
 Ücretli planda ([Radar ya da Pro](https://afteraudit.com/tr/fiyatlar)) bir AfterAudit hesabı, en az bir proje ve Claude Code.
 
-Düzeltme görevleri ve tarama kanıtı bitmiş bir site taramasından gelir. Taramayı AfterAudit'te siz başlatırsınız; yeni tarama Pro planında var,
-Radar'da yok.
+Düzeltme görevleri ve tarama kanıtı bitmiş bir site taramasından gelir. Taramayı AfterAudit'te siz başlatırsınız. Radar'da
+her site için bir kez, en fazla 25 sayfalık küçük bir tarama var; tam ve yinelenen tarama Pro planında.
 
 ## Kurulum
 

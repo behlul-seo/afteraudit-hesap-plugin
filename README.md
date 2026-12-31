@@ -10,7 +10,8 @@ next crawl check it. Looking for the free check that needs no account? That is a
 
 - An AfterAudit account on a paid plan ([Radar or Pro](https://afteraudit.com/pricing)), with at least one project
 - Claude Code
-- For fix tasks and crawl evidence, a finished crawl of the site. You start it in AfterAudit; new crawls are part of Pro, not of Radar
+- For fix tasks and crawl evidence, a finished crawl of the site. You start it in AfterAudit; Radar starts one small
+  crawl per site, once, of at most 25 pages. Full and repeated crawls are part of Pro
 
 ## Install
 
