@@ -49,6 +49,8 @@ kesebilirsiniz.
 | `/afteraudit-hesap:yayin-sonrasi`                 | Yayından sonra son taramada ne değişti, ne bozuldu; karşılaştıracak tarama yoksa bunu söyler     |
 | `/afteraudit-hesap:yonetici-ozeti`                | Yöneticiniz için kısa durum özeti                                                                |
 
+AfterAudit'in Flu ekranında hazırladığınız paketin ayrı becerisi yok: "Flu paketimi uygula" yazın, `gorev-uygula` paketi izler.
+
 ## Araçlar
 
 | Araç                     | İzin           |                                                                                                         |
@@ -72,6 +74,7 @@ kesebilirsiniz.
 | `kartlar`                | `kanit:oku`    | açık kartlar: ne bulundu, ne yapılacak (yalnız proje sahibi)                                            |
 | `kart`                   | `kanit:oku`    | tek kart iş olarak: adresler, bugün ve öneri, aynı kalacaklar, bilinmeyenler, kanıt                     |
 | `is_sonuclari`           | `gorev:oku`    | yapılan işlerin sonucu; tıklama kısmı yalnız `gsc:oku` ile                                              |
+| `flu_paketi`             | `gorev:oku`    | Flu paketiniz: Radar'da sayfa sayfa, Pro'da bütün site için de (yalnız proje sahibi)                    |
 | `arama_verisi`           | `gsc:oku`      | görev başına Search Console kanıtımız ve ona dayanan sinyaller                                          |
 | `baglanti_plani`         | `gsc:oku`      | eklenmeye hazır iç bağlantılar ve onayladığınız listeler                                                |
 | `yenileme_plani`         | `gsc:oku`      | Google'da ikinci sayfada çıkan sayfalarınız ve dört yenileme adımı                                      |
@@ -87,7 +90,7 @@ kesebilirsiniz.
 Seçtiğiniz projelerin görev ve tarama verisi, bağladığınız uygulamaya ve onu sunan şirkete gider (Claude Code için Anthropic). O şirket
 veriyi kendi koşullarına göre işler.
 
-Search Console verisi AfterAudit'ten yalnız `gsc:oku` izniyle çıkar: kendi araçlarında, ona dayanan kartlarda, yapılan işlerin
+Search Console verisi AfterAudit'ten yalnız `gsc:oku` izniyle çıkar: kendi araçlarında, ona dayanan kartlarda ve Flu adımlarında, yapılan işlerin
 tıklama sonucunda ve yukarıda "yalnız `gsc:oku` ile" yazan yerlerde. İzin kutusu işaretsiz gelir; veri yalnız sahibi olduğunuz, Google hesabını da kendiniz bağladığınız projede gelir.
 
 Başka bir Search Console aracı kullanıyorsanız bırakmayın: ham sayıları ona, görevi, kanıtını ve düzeltmeden sonra ne olduğunu AfterAudit'e

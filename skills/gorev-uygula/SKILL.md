@@ -1,6 +1,6 @@
 ---
 name: gorev-uygula
-description: Applies one AfterAudit fix task in the user's own repository. Reads the task and its evidence, shows a plan, edits only after the user's yes, runs the project's checks, opens a draft pull request when the user says yes to one, and says the task is fixed only once the change is live. Use when the user wants to do an AfterAudit task, names a task key, or picks a fix from the daily brief.
+description: Applies one AfterAudit fix task in the user's own repository. Reads the task and its evidence, shows a plan, edits only after the user's yes, runs the project's checks, opens a draft pull request when the user says yes to one, and says the task is fixed only once the change is live. Use when the user wants to do an AfterAudit task, names a task key, picks a fix from the daily brief, or asks for the package they made on AfterAudit's Flu screen.
 argument-hint: "[task key]"
 ---
 
@@ -12,6 +12,16 @@ The user's own repository, the user's own approval. AfterAudit never writes to a
    open tasks and ask. A task marked `refused` is one the user does not want: leave it out. `sameCauseAs` and `samePagesAs` name the tasks
    to plan together with this one. Keep its `task_key`, `version` and the run's `id` (the `run_id` of step 9). `task_not_found` means the newest crawl
    does not list it: say so and stop.
+
+   **A Flu package is no task.** When the user asks for what they chose on the Flu screen ("apply my Flu package"), call `flu_paketi`, for
+   one page with its `page`, and follow the package instead of the steps below. A long one comes in parts: read every part first. Say each
+   `second_look` finding that blocks, or that no second look was done. Then list its steps in plain words and wait for the user's yes: their
+   "apply it" is not that yes. Report nothing of it to AfterAudit, and do not offer to after the release: the user says it on the Flu
+   screen. Radar opens Flu page by page, Pro for the whole site too, and only the project's owner reads a package, and only one they made.
+   When the tool is not listed, stop: no task or card replaces the package. Signing in again does not bring it, and no permission box is
+   missing. Say that Flu comes with the user's own Radar or Pro plan; if they have one, closing and reopening this application loads the
+   new list of tools, and "ZIP İndir" ("Download ZIP") on the Flu screen gives the same package as a file.
+
 2. **Read the evidence.** Call `gorev` with that key. Do not start from the title alone. It is often enough. Ask for more only when the
    cause is still open, one call for one question:
 
